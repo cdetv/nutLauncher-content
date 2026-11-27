@@ -513,5 +513,12 @@
   "tag_dvergercopper_1x1_enforced_bal_description": "",
   "tag_wood_roof_45_lukarna_bal": "Thatch Roof Dormer 45°",
   "tag_woodwall_curved_bal": "Curved Wood Wall",
-  "tag_woodfloor_curved2x2_bal":"Curved Wood Floor 2x2m"
+  "tag_woodfloor_curved2x2_bal":"Curved Wood Floor 2x2m",
+  "tag_wood_wall_half_reverse_bal": "Woodwall 1x2m Reversed",
+  "tag_woodwall_quarter_clean_bal": "Clean Woodwall 1x1m",
+  "tag_woodwall_half_clean_bal": "Clean Woodwall 1x2m",
+  "tag_woodwall4m_clean_bal": "Clean Woodwall 2x4m",
+  "tag_woodwall1m_clean_bal": "Clean Woodwall 2x1m",
+  "tag_woodwall_clean_bal": "Clean Woodwall 2x2m"
+
 }

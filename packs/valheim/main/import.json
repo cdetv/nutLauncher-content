@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "profileName": "Order Of The Nut",
-  "importedAt": "2026-11-05T23:06:14.5326616Z",
-  "source": "code:01a1adea-33c7-7145-6057-c8c3786c90d2",
+  "importedAt": "2026-11-27T03:36:00.9190829Z",
+  "source": "code:01a21b12-84d3-22e0-1a78-94fb56fc22b2",
   "mods": [
     {
       "id": "denikson-BepInExPack_Valheim",
@@ -23,10 +23,10 @@
     },
     {
       "id": "ValheimModding-Jotunn",
-      "version": "2.30.2",
+      "version": "2.30.3",
       "enabled": true,
-      "size": 835193,
-      "sha256": "8aae92da2be0eb6820cd4cf57e2f6c1d6ad0d738d4915966e7c3d7a94e9a9b0f",
+      "size": 835744,
+      "sha256": "4df17317385ac0908057fa1e3ab4465eb45b858e90f43f8edc399bcfa979922c",
       "dependencies": [
         "denikson-BepInExPack_Valheim"
       ],
@@ -39,7 +39,7 @@
         "description": "J\u00F6tunn (/\u02C8j\u0254\u02D0t\u028An/, \u0027giant\u0027), the Valheim Library was created with the goal of making the lives of mod developers easier. It enables you to create mods for Valheim using an abstracted API so you can focus on the actual content creation.",
         "websiteUrl": "https://github.com/Valheim-Modding/Jotunn",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/ValheimModding-Jotunn-2.30.2.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/ValheimModding-Jotunn-2.30.3.png"
       }
     },
     {
@@ -84,10 +84,10 @@
     },
     {
       "id": "RandyKnapp-EpicLoot",
-      "version": "0.15.6",
+      "version": "0.16.0",
       "enabled": true,
-      "size": 34227153,
-      "sha256": "d0a952a3a111fae7d40f3ca4d2c508ec82825f1b9b6f91f6c862f2f54336d96d",
+      "size": 42330621,
+      "sha256": "d6cb32816eddf59769557813ee0af91657e6865475ab9fe5cac9ef8eaaf3e2eb",
       "dependencies": [
         "denikson-BepInExPack_Valheim",
         "ValheimModding-JsonDotNET",
@@ -102,7 +102,7 @@
         "description": "Adds loot drops, magic items, and enchanting to Valheim.",
         "websiteUrl": "https://discord.gg/ZNhYeavv3C",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/RandyKnapp-EpicLoot-0.15.6.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/RandyKnapp-EpicLoot-0.16.0.png"
       }
     },
     {
@@ -128,10 +128,10 @@
     },
     {
       "id": "JereKuusela-Server_devcommands",
-      "version": "1.116.0",
+      "version": "1.117.0",
       "enabled": true,
-      "size": 318016,
-      "sha256": "3782b6d83922af5e40473e884beca0ac3fcc41c89848a2ae68773a0868f5fb97",
+      "size": 321322,
+      "sha256": "7089e8353dc0c383bbce7ba0a1b225be91abe55d77c54d19c1add712492c73b9",
       "dependencies": [
         "denikson-BepInExPack_Valheim"
       ],
@@ -144,7 +144,7 @@
         "description": "Enables devcommands and utilities for server admins.",
         "websiteUrl": "https://discord.gg/VFRJcPwUdm",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/JereKuusela-Server_devcommands-1.116.0.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/JereKuusela-Server_devcommands-1.117.0.png"
       }
     },
     {
@@ -233,10 +233,10 @@
     },
     {
       "id": "Vapok-AdventureBackpacks",
-      "version": "2.4.6",
+      "version": "2.4.8",
       "enabled": true,
-      "size": 11851343,
-      "sha256": "7b8dfd18c5263f4f14cd41d34c4b5f2846bcdf18819ee7b7c26f26e10616a840",
+      "size": 11853234,
+      "sha256": "ae2b83a02485798a9d77b1cc4b73dd9da24e8711570a440ea163532f3fe93fe7",
       "dependencies": [
         "denikson-BepInExPack_Valheim",
         "ValheimModding-Jotunn",
@@ -251,15 +251,15 @@
         "description": "A Valheim Mod to add a catalogue of Adventuring Backpacks to the Game. These packs will grow and become more useful as the game progresses.",
         "websiteUrl": "https://github.com/Vapok/AdventureBackpacks",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/Vapok/AdventureBackpacks/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Vapok-AdventureBackpacks-2.4.6.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Vapok-AdventureBackpacks-2.4.8.png"
       }
     },
     {
       "id": "OdinPlus-OdinArchitect",
-      "version": "1.9.4",
+      "version": "1.9.5",
       "enabled": true,
-      "size": 21442739,
-      "sha256": "1641f82aeeb7e68def49b82312ada850cb3c724dacf4f75b164b471f1503a4ee",
+      "size": 21440014,
+      "sha256": "825d74bb52575cc3d2fdd4489fb1a5357d0622afa9b3b1fd0ff1acc401b25b11",
       "dependencies": [
         "ValheimModding-Jotunn"
       ],
@@ -272,7 +272,7 @@
         "description": "Odin Architect is a mod that will allow you to build more with more structures and on a larger scale. You will find here not only larger counterparts of basic buildings but also completely new ones",
         "websiteUrl": "https://discord.gg/jkcJCq2sK5",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/OdinPlus/OdinArchitect/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/OdinPlus-OdinArchitect-1.9.4.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/OdinPlus-OdinArchitect-1.9.5.png"
       }
     },
     {
@@ -464,10 +464,10 @@
     },
     {
       "id": "MidnightMods-ValheimArmory",
-      "version": "1.38.0",
+      "version": "1.38.1",
       "enabled": true,
-      "size": 29337078,
-      "sha256": "1468a2d5782213d343d3fcec493483455c69d4e9bbd6412ef3aad31c6ca6c9a2",
+      "size": 29337260,
+      "sha256": "b708ae3509f33a53b57cbf25fd7846b9c22f5b4951f7678cfa78afc374556710",
       "dependencies": [
         "denikson-BepInExPack_Valheim",
         "ValheimModding-Jotunn"
@@ -481,15 +481,15 @@
         "description": "ValheimArmory aims to create a more diverse selection of weapons to make all playstyles feel fully supported at each level.",
         "websiteUrl": "https://discord.gg/Dmr9PQTy9m",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/MidnightMods/ValheimArmory/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/MidnightMods-ValheimArmory-1.38.0.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/MidnightMods-ValheimArmory-1.38.1.png"
       }
     },
     {
       "id": "southsil-SouthsilArmor",
-      "version": "3.2.2",
+      "version": "3.2.3",
       "enabled": true,
-      "size": 94585805,
-      "sha256": "5a7ff7629a6115afc92c857b3daf2e46b403b4984619da1e2a440d59b0b8f4de",
+      "size": 95067246,
+      "sha256": "40098efe26ba920b4f35669103a89a173704605f11712d5099770867ebead32d",
       "dependencies": [
         "denikson-BepInExPack_Valheim"
       ],
@@ -501,7 +501,7 @@
         "author": "southsil",
         "description": "Adds over 30 entirely new armor sets, spread across all biomes!",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/southsil/SouthsilArmor/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/southsil-SouthsilArmor-3.2.2.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/southsil-SouthsilArmor-3.2.3.png"
       }
     },
     {
@@ -614,10 +614,10 @@
     },
     {
       "id": "ComfyMods-SearsCatalog",
-      "version": "1.10.0",
+      "version": "1.13.0",
       "enabled": true,
-      "size": 54099,
-      "sha256": "772da7c0cee718bc0807296ebb3649270dcc3ee33d8667cdcb97d90a4c7831c4",
+      "size": 56660,
+      "sha256": "03e04b79c489c2d78236e0d9468e8cab8c090cd4c0395dc2cceec6c7c0e8f87c",
       "dependencies": [
         "denikson-BepInExPack_Valheim"
       ],
@@ -630,7 +630,7 @@
         "description": "Resize and reposition the build panel in-game.",
         "websiteUrl": "https://github.com/redseiko/ComfyMods/tree/main/SearsCatalog",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/ComfyMods/SearsCatalog/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/ComfyMods-SearsCatalog-1.10.0.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/ComfyMods-SearsCatalog-1.13.0.png"
       }
     },
     {
@@ -699,10 +699,10 @@
     },
     {
       "id": "Marlthon-OdinShip",
-      "version": "0.8.7",
+      "version": "0.8.8",
       "enabled": true,
-      "size": 39910671,
-      "sha256": "9c887d6121218c97ddfba216b307a04040f1bf196fcbe461f510866dabaae6a3",
+      "size": 40273603,
+      "sha256": "d5f681b304236b17456e0e1db45615360ec388d205037f9d3373cc9051eaea80",
       "dependencies": [
         "denikson-BepInExPack_Valheim"
       ],
@@ -715,15 +715,15 @@
         "description": "Add to your game the most beautiful and functional boats, in all there are 7 boats in the cargo and war categories.",
         "websiteUrl": "https://marlthon.com",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/Marlthon/OdinShip/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Marlthon-OdinShip-0.8.7.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Marlthon-OdinShip-0.8.8.png"
       }
     },
     {
       "id": "warpalicious-More_World_Locations_AIO",
-      "version": "5.2.3",
+      "version": "5.2.4",
       "enabled": true,
-      "size": 272218412,
-      "sha256": "999c6706fd0c8f794d8ba08eaae4a08880c8b5f606ea2b2889c3ad1589cb64b5",
+      "size": 274136715,
+      "sha256": "5346990cece9c772905bddb5b5419e00f8c71983543b6ac5ab827c6d3de667fe",
       "dependencies": [
         "denikson-BepInExPack_Valheim",
         "ValheimModding-JsonDotNET",
@@ -739,7 +739,7 @@
         "description": "Adds 190 new POI locations including dungeons, traders, ports and much more to enhance Valheim\u0027s world exploration.",
         "websiteUrl": "https://discord.gg/3aaru2VyHJ",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/warpalicious/More_World_Locations_AIO/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/warpalicious-More_World_Locations_AIO-5.2.3.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/warpalicious-More_World_Locations_AIO-5.2.4.png"
       }
     },
     {
@@ -806,10 +806,10 @@
     },
     {
       "id": "Xutz-ValheimCuisine",
-      "version": "2.3.4",
+      "version": "2.3.6",
       "enabled": true,
-      "size": 99010770,
-      "sha256": "defa45b7b56ce66f85289ca8be40bfbdab98ff95cbb5c34a79052f2b351ffd9c",
+      "size": 94556662,
+      "sha256": "e6613d1a8061d4fc57df3dfede006099335c4b3884f149bed8f1aab75bf621c8",
       "dependencies": [
         "denikson-BepInExPack_Valheim"
       ],
@@ -822,7 +822,7 @@
         "description": "Adds more than 300 food recipes inspired on cultural nordic delicacies, with norse mythology references to fit the game.",
         "websiteUrl": "https://www.nexusmods.com/valheim/mods/2155?tab=description",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/Xutz/ValheimCuisine/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Xutz-ValheimCuisine-2.3.4.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Xutz-ValheimCuisine-2.3.6.png"
       }
     },
     {
@@ -868,10 +868,10 @@
     },
     {
       "id": "Balrond-balrond_constructions",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "enabled": true,
-      "size": 40462532,
-      "sha256": "264cdb3ecbc50534e3660077f869b164c2eab222540d763a0e49cc5c8d1cefa1",
+      "size": 40501905,
+      "sha256": "79f784b44d5521950778b128acec66fe84516bbbc4f18a0b2167af100402f31d",
       "dependencies": [],
       "pluginGuids": [
         "balrond.astafaraios.BalrondConstructions"
@@ -882,15 +882,15 @@
         "description": "A growing set of over 300 construction pieces of both vanilla types and new",
         "websiteUrl": "https://discord.gg/Jfp8T5N7Pv",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/Balrond/balrond_constructions/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Balrond-balrond_constructions-1.5.2.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/Balrond-balrond_constructions-1.5.3.png"
       }
     },
     {
       "id": "OdinPlus-OdinsFoodBarrels",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "enabled": true,
-      "size": 5293787,
-      "sha256": "85114040d6f3ee50e999846f04dbb785acc681193e84bac55c1cc401b4a950d7",
+      "size": 5292367,
+      "sha256": "486f012bbd61a877267034e975ca0a40f49b679c5e4839363918e21dd9fd424c",
       "dependencies": [],
       "pluginGuids": [
         "gravebear.odinsfoodbarrels"
@@ -901,7 +901,7 @@
         "description": "ModWish from OdinPlus Community - buildable dynamic storage containers for seeds, fruits, and vegetables!",
         "websiteUrl": "https://discord.gg/mbkPcvu9ax",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/OdinPlus-OdinsFoodBarrels-1.4.1.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/OdinPlus-OdinsFoodBarrels-1.4.2.png"
       }
     },
     {
@@ -951,10 +951,10 @@
     },
     {
       "id": "JereKuusela-Upgrade_World",
-      "version": "1.87.0",
+      "version": "1.88.0",
       "enabled": true,
-      "size": 238363,
-      "sha256": "48469359a4a5b31a27cd8f09f1bd1273c76d19e3ec0c104f318164e9a7263fd8",
+      "size": 238623,
+      "sha256": "5a3534d1693b8e37fe45cd114ae6a814099a70885cfe69cf986fe67c9bbea13c",
       "dependencies": [
         "denikson-BepInExPack_Valheim",
         "JereKuusela-Server_devcommands"
@@ -968,7 +968,7 @@
         "description": "A tool which can add new content to already explored areas.",
         "websiteUrl": "https://discord.gg/VFRJcPwUdm",
         "thunderstoreUrl": "https://thunderstore.io/c/valheim/p/JereKuusela/Upgrade_World/",
-        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/JereKuusela-Upgrade_World-1.87.0.png"
+        "iconUrl": "https://ccdn.thunderstore.io/live/repository/icons/JereKuusela-Upgrade_World-1.88.0.png"
       }
     },
     {
@@ -1038,7 +1038,7 @@
     },
     {
       "path": "BepInEx/config/BalrondConstructions-translation/English.json",
-      "sha256": "202d83949c820ff9cd358d003e9423ca25ac1d8691eed787f0ecc27ba7ecba0a"
+      "sha256": "6656eadee5107189738286783a2444ed6eeb30c8694f39bd83e24e8aabd6db66"
     },
     {
       "path": "BepInEx/config/BalrondConstructions-translation/French.json",
